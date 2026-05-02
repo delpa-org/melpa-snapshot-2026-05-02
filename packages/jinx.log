@@ -1,0 +1,19 @@
+ • Building package jinx (from github:minad/jinx)...
+Updating /mnt/store/melpa/working/jinx/
+Checking out 70d7a0680edcb0db74b0c9c89a5b5bf4de3eeb20
+Copying files (->) and directories (=>)
+  from /mnt/store/melpa/working/jinx/
+  to /tmp/jinx-2jqE2i/jinx-20260325.1326
+    jinx.el -> jinx.el
+    jinx-mod.c -> jinx-mod.c
+    emacs-module.h -> emacs-module.h
+Created jinx-20260325.1326.tar containing:
+  jinx-20260325.1326/
+  jinx-20260325.1326/emacs-module.h
+  jinx-20260325.1326/jinx-mod.c
+  jinx-20260325.1326/jinx-pkg.el
+  jinx-20260325.1326/jinx.el
+ ✓ Success:
+  2026-05-02T01:59:50+0000  jinx-20260325.1326.entry
+  2026-05-02T01:59:49+0000  jinx-20260325.1326.tar
+Built jinx in 5.542s, finished at 2026-05-02T01:59:51+0000

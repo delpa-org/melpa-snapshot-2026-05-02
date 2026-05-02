@@ -1,0 +1,15 @@
+ • Building package key-quiz (from github:federicotdn/key-quiz)...
+Updating /mnt/store/melpa/working/key-quiz/
+Checking out 1ee67f3f8977d95785e021f7896685de1979137e
+Copying files (->) and directories (=>)
+  from /mnt/store/melpa/working/key-quiz/
+  to /tmp/key-quiz-8eHS1S/key-quiz-20200226.2129
+    key-quiz.el -> key-quiz.el
+Created key-quiz-20200226.2129.tar containing:
+  key-quiz-20200226.2129/
+  key-quiz-20200226.2129/key-quiz-pkg.el
+  key-quiz-20200226.2129/key-quiz.el
+ ✓ Success:
+  2026-05-02T02:01:25+0000  key-quiz-20200226.2129.entry
+  2026-05-02T02:01:25+0000  key-quiz-20200226.2129.tar
+Built key-quiz in 3.020s, finished at 2026-05-02T02:01:26+0000

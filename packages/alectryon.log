@@ -1,0 +1,17 @@
+ • Building package alectryon (from github:cpitclaudel/alectryon)...
+Updating /mnt/store/melpa/working/alectryon/
+Checking out 86bac4eae28c2d6f27859a4ca8821a374e8b1c4f
+Copying files (->) and directories (=>)
+  from /mnt/store/melpa/working/alectryon/
+  to /tmp/alectryon-xeAarS/alectryon-20260406.2342
+  ! etc/elisp/alectryon-tests.el -> alectryon-tests.el
+  ! etc/elisp/alectryon.el -> alectryon.el
+Created alectryon-20260406.2342.tar containing:
+  alectryon-20260406.2342/
+  alectryon-20260406.2342/alectryon-pkg.el
+  alectryon-20260406.2342/alectryon-tests.el
+  alectryon-20260406.2342/alectryon.el
+ ✓ Success:
+  2026-05-02T01:21:57+0000  alectryon-20260406.2342.entry
+  2026-05-02T01:21:57+0000  alectryon-20260406.2342.tar
+Built alectryon in 4.197s, finished at 2026-05-02T01:21:58+0000

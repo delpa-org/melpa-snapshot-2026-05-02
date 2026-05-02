@@ -1,0 +1,19 @@
+ • Building package acp (from github:xenodium/acp.el)...
+Updating /mnt/store/melpa/working/acp/
+Checking out c32fbf8df34ed0095853a8cf55dc783e68b67d90
+Copying files (->) and directories (=>)
+  from /mnt/store/melpa/working/acp/
+  to /tmp/acp-nDau7Y/acp-20260325.1158
+    acp-fakes.el -> acp-fakes.el
+    acp-traffic.el -> acp-traffic.el
+    acp.el -> acp.el
+Created acp-20260325.1158.tar containing:
+  acp-20260325.1158/
+  acp-20260325.1158/acp-fakes.el
+  acp-20260325.1158/acp-pkg.el
+  acp-20260325.1158/acp-traffic.el
+  acp-20260325.1158/acp.el
+ ✓ Success:
+  2026-05-02T01:21:22+0000  acp-20260325.1158.entry
+  2026-05-02T01:21:22+0000  acp-20260325.1158.tar
+Built acp in 3.509s, finished at 2026-05-02T01:21:23+0000

@@ -1,0 +1,17 @@
+ • Building package pinot (from github:tkf/emacs-pinot-search)...
+Updating /mnt/store/melpa/working/pinot/
+Checking out 67fda555a155b22bb2ce44ba618b4bd6fc5f144a
+Copying files (->) and directories (=>)
+  from /mnt/store/melpa/working/pinot/
+  to /tmp/pinot-GYa2Tb/pinot-20140211.2026
+    pinot.el -> pinot.el
+    pinot-search-wrapper.py -> pinot-search-wrapper.py
+Created pinot-20140211.2026.tar containing:
+  pinot-20140211.2026/
+  pinot-20140211.2026/pinot-pkg.el
+  pinot-20140211.2026/pinot-search-wrapper.py
+  pinot-20140211.2026/pinot.el
+ ✓ Success:
+  2026-05-01T23:42:34+0000  pinot-20140211.2026.entry
+  2026-05-01T23:42:34+0000  pinot-20140211.2026.tar
+Built pinot in 3.164s, finished at 2026-05-01T23:42:35+0000

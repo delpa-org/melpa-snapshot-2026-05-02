@@ -1,0 +1,15 @@
+ • Building package lit-ts-mode (from github:ispringle/lit-ts-mode)...
+Updating /mnt/store/melpa/working/lit-ts-mode/
+Checking out 9dae586c13b28c467cda462c767d10e2ade3658f
+Copying files (->) and directories (=>)
+  from /mnt/store/melpa/working/lit-ts-mode/
+  to /tmp/lit-ts-mode-z8wFKl/lit-ts-mode-20260224.2121
+    lit-ts-mode.el -> lit-ts-mode.el
+Created lit-ts-mode-20260224.2121.tar containing:
+  lit-ts-mode-20260224.2121/
+  lit-ts-mode-20260224.2121/lit-ts-mode-pkg.el
+  lit-ts-mode-20260224.2121/lit-ts-mode.el
+ ✓ Success:
+  2026-05-02T02:03:39+0000  lit-ts-mode-20260224.2121.entry
+  2026-05-02T02:03:39+0000  lit-ts-mode-20260224.2121.tar
+Built lit-ts-mode in 2.882s, finished at 2026-05-02T02:03:40+0000

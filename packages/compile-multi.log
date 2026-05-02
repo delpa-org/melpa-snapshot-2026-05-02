@@ -1,0 +1,15 @@
+ • Building package compile-multi (from github:mohkale/compile-multi)...
+Updating /mnt/store/melpa/working/compile-multi/
+Checking out d111f99303ceb0354e37e2a5cd7f504d19f105f7
+Copying files (->) and directories (=>)
+  from /mnt/store/melpa/working/compile-multi/
+  to /tmp/compile-multi-CX5GGk/compile-multi-20250831.1542
+    compile-multi.el -> compile-multi.el
+Created compile-multi-20250831.1542.tar containing:
+  compile-multi-20250831.1542/
+  compile-multi-20250831.1542/compile-multi-pkg.el
+  compile-multi-20250831.1542/compile-multi.el
+ ✓ Success:
+  2026-05-02T01:30:57+0000  compile-multi-20250831.1542.entry
+  2026-05-02T01:30:57+0000  compile-multi-20250831.1542.tar
+Built compile-multi in 5.645s, finished at 2026-05-02T01:30:59+0000

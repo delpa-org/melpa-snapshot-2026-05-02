@@ -1,0 +1,17 @@
+ • Building package org-invox (from github:a-manumohan/org-invox)...
+Updating /mnt/store/melpa/working/org-invox/
+Checking out 6725996a43a1f223caf202eed9d81efd08adf5a7
+Copying files (->) and directories (=>)
+  from /mnt/store/melpa/working/org-invox/
+  to /tmp/org-invox-OWnH1o/org-invox-20260408.1633
+    org-invox-export.el -> org-invox-export.el
+    org-invox.el -> org-invox.el
+Created org-invox-20260408.1633.tar containing:
+  org-invox-20260408.1633/
+  org-invox-20260408.1633/org-invox-export.el
+  org-invox-20260408.1633/org-invox-pkg.el
+  org-invox-20260408.1633/org-invox.el
+ ✓ Success:
+  2026-05-01T23:36:56+0000  org-invox-20260408.1633.entry
+  2026-05-01T23:36:56+0000  org-invox-20260408.1633.tar
+Built org-invox in 3.379s, finished at 2026-05-01T23:36:57+0000

@@ -1,0 +1,15 @@
+ • Building package highlight-indentation (from github:antonj/Highlight-Indentation-for-Emacs)...
+Updating /mnt/store/melpa/working/highlight-indentation/
+Checking out d88db4248882da2d4316e76ed673b4ac1fa99ce3
+Copying files (->) and directories (=>)
+  from /mnt/store/melpa/working/highlight-indentation/
+  to /tmp/highlight-indentation-9bB2zM/highlight-indentation-20210221.1418
+    highlight-indentation.el -> highlight-indentation.el
+Created highlight-indentation-20210221.1418.tar containing:
+  highlight-indentation-20210221.1418/
+  highlight-indentation-20210221.1418/highlight-indentation-pkg.el
+  highlight-indentation-20210221.1418/highlight-indentation.el
+ ✓ Success:
+  2026-05-02T01:55:38+0000  highlight-indentation-20210221.1418.entry
+  2026-05-02T01:55:38+0000  highlight-indentation-20210221.1418.tar
+Built highlight-indentation in 3.513s, finished at 2026-05-02T01:55:39+0000

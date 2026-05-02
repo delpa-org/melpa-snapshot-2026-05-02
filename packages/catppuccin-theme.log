@@ -1,0 +1,17 @@
+ • Building package catppuccin-theme (from github:catppuccin/emacs)...
+Updating /mnt/store/melpa/working/catppuccin-theme/
+Checking out 7435adc7f81eaf3b1b254fd2156ff3abd7a171c4
+Copying files (->) and directories (=>)
+  from /mnt/store/melpa/working/catppuccin-theme/
+  to /tmp/catppuccin-theme-2zrxJq/catppuccin-theme-20260406.30
+    catppuccin-definitions.el -> catppuccin-definitions.el
+    catppuccin-theme.el -> catppuccin-theme.el
+Created catppuccin-theme-20260406.30.tar containing:
+  catppuccin-theme-20260406.30/
+  catppuccin-theme-20260406.30/catppuccin-definitions.el
+  catppuccin-theme-20260406.30/catppuccin-theme-pkg.el
+  catppuccin-theme-20260406.30/catppuccin-theme.el
+ ✓ Success:
+  2026-05-02T01:27:31+0000  catppuccin-theme-20260406.30.entry
+  2026-05-02T01:27:31+0000  catppuccin-theme-20260406.30.tar
+Built catppuccin-theme in 3.656s, finished at 2026-05-02T01:27:32+0000

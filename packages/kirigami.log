@@ -1,0 +1,15 @@
+ • Building package kirigami (from github:jamescherti/kirigami.el)...
+Updating /mnt/store/melpa/working/kirigami/
+Checking out 95e6b2c14e8eb3ab6f7bacc1a3f112246b6a54c9
+Copying files (->) and directories (=>)
+  from /mnt/store/melpa/working/kirigami/
+  to /tmp/kirigami-xz5u2U/kirigami-20260430.1555
+    kirigami.el -> kirigami.el
+Created kirigami-20260430.1555.tar containing:
+  kirigami-20260430.1555/
+  kirigami-20260430.1555/kirigami-pkg.el
+  kirigami-20260430.1555/kirigami.el
+ ✓ Success:
+  2026-05-02T02:01:44+0000  kirigami-20260430.1555.entry
+  2026-05-02T02:01:44+0000  kirigami-20260430.1555.tar
+Built kirigami in 3.064s, finished at 2026-05-02T02:01:45+0000

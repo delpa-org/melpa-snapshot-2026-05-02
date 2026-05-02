@@ -1,0 +1,37 @@
+ • Building package polymode (from github:polymode/polymode)...
+Updating /mnt/store/melpa/working/polymode/
+Checking out 4604f55cc020c75562526fb76b723e5e242c97c0
+Copying files (->) and directories (=>)
+  from /mnt/store/melpa/working/polymode/
+  to /tmp/polymode-VAczGY/polymode-20260302.1043
+    poly-lock.el -> poly-lock.el
+    polymode-base.el -> polymode-base.el
+    polymode-classes.el -> polymode-classes.el
+    polymode-compat.el -> polymode-compat.el
+    polymode-core.el -> polymode-core.el
+    polymode-debug.el -> polymode-debug.el
+    polymode-export.el -> polymode-export.el
+    polymode-methods.el -> polymode-methods.el
+    polymode-tangle.el -> polymode-tangle.el
+    polymode-test-utils.el -> polymode-test-utils.el
+    polymode-weave.el -> polymode-weave.el
+    polymode.el -> polymode.el
+Created polymode-20260302.1043.tar containing:
+  polymode-20260302.1043/
+  polymode-20260302.1043/poly-lock.el
+  polymode-20260302.1043/polymode-base.el
+  polymode-20260302.1043/polymode-classes.el
+  polymode-20260302.1043/polymode-compat.el
+  polymode-20260302.1043/polymode-core.el
+  polymode-20260302.1043/polymode-debug.el
+  polymode-20260302.1043/polymode-export.el
+  polymode-20260302.1043/polymode-methods.el
+  polymode-20260302.1043/polymode-pkg.el
+  polymode-20260302.1043/polymode-tangle.el
+  polymode-20260302.1043/polymode-test-utils.el
+  polymode-20260302.1043/polymode-weave.el
+  polymode-20260302.1043/polymode.el
+ ✓ Success:
+  2026-05-01T23:43:29+0000  polymode-20260302.1043.entry
+  2026-05-01T23:43:29+0000  polymode-20260302.1043.tar
+Built polymode in 3.818s, finished at 2026-05-01T23:43:30+0000

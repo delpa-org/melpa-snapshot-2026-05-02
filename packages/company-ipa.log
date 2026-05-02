@@ -1,0 +1,15 @@
+ • Building package company-ipa (from gitlab:mguzmann89/company-ipa)...
+Updating /mnt/store/melpa/working/company-ipa/
+Checking out 8634021cac885f53f3274ef6dcce7eab19321046
+Copying files (->) and directories (=>)
+  from /mnt/store/melpa/working/company-ipa/
+  to /tmp/company-ipa-j0qXE6/company-ipa-20210307.1838
+    company-ipa.el -> company-ipa.el
+Created company-ipa-20210307.1838.tar containing:
+  company-ipa-20210307.1838/
+  company-ipa-20210307.1838/company-ipa-pkg.el
+  company-ipa-20210307.1838/company-ipa.el
+ ✓ Success:
+  2026-05-02T01:30:21+0000  company-ipa-20210307.1838.entry
+  2026-05-02T01:30:21+0000  company-ipa-20210307.1838.tar
+Built company-ipa in 4.210s, finished at 2026-05-02T01:30:22+0000

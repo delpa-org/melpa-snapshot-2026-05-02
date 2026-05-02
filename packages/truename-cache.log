@@ -1,0 +1,19 @@
+ • Building package truename-cache (from github:meedstrom/truename-cache)...
+Updating /mnt/store/melpa/working/truename-cache/
+Checking out 6540dd050c0db1e73e03dfa6fe253dd5fb03b579
+Copying files (->) and directories (=>)
+  from /mnt/store/melpa/working/truename-cache/
+  to /tmp/truename-cache-gtBbGI/truename-cache-20260305.246
+    truename-cache.el -> truename-cache.el
+    truename-cache.texi -> truename-cache.texi
+Generating truename-cache.info
+Created truename-cache-20260305.246.tar containing:
+  truename-cache-20260305.246/
+  truename-cache-20260305.246/dir
+  truename-cache-20260305.246/truename-cache-pkg.el
+  truename-cache-20260305.246/truename-cache.el
+  truename-cache-20260305.246/truename-cache.info
+ ✓ Success:
+  2026-05-01T23:59:03+0000  truename-cache-20260305.246.entry
+  2026-05-01T23:59:03+0000  truename-cache-20260305.246.tar
+Built truename-cache in 5.134s, finished at 2026-05-01T23:59:04+0000

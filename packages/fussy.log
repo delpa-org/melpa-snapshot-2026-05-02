@@ -1,0 +1,15 @@
+ • Building package fussy (from github:jojojames/fussy)...
+Updating /mnt/store/melpa/working/fussy/
+Checking out ce8c93c13a921ef4eadff3505cf95ec8e63bf05b
+Copying files (->) and directories (=>)
+  from /mnt/store/melpa/working/fussy/
+  to /tmp/fussy-GeSeTB/fussy-20260430.937
+    fussy.el -> fussy.el
+Created fussy-20260430.937.tar containing:
+  fussy-20260430.937/
+  fussy-20260430.937/fussy-pkg.el
+  fussy-20260430.937/fussy.el
+ ✓ Success:
+  2026-05-02T01:48:40+0000  fussy-20260430.937.entry
+  2026-05-02T01:48:40+0000  fussy-20260430.937.tar
+Built fussy in 5.196s, finished at 2026-05-02T01:48:42+0000

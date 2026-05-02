@@ -1,0 +1,15 @@
+ • Building package json-process-client (from github:DamienCassou/json-process-client)...
+Updating /mnt/store/melpa/working/json-process-client/
+Checking out 6485953fe6eff62938fd08720811c6fdd09d7d22
+Copying files (->) and directories (=>)
+  from /mnt/store/melpa/working/json-process-client/
+  to /tmp/json-process-client-O6YYHl/json-process-client-20250330.728
+    json-process-client.el -> json-process-client.el
+Created json-process-client-20250330.728.tar containing:
+  json-process-client-20250330.728/
+  json-process-client-20250330.728/json-process-client-pkg.el
+  json-process-client-20250330.728/json-process-client.el
+ ✓ Success:
+  2026-05-02T02:00:29+0000  json-process-client-20250330.728.entry
+  2026-05-02T02:00:29+0000  json-process-client-20250330.728.tar
+Built json-process-client in 2.878s, finished at 2026-05-02T02:00:30+0000

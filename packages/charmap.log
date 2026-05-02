@@ -1,0 +1,15 @@
+ • Building package charmap (from github:lateau/charmap)...
+Updating /mnt/store/melpa/working/charmap/
+Checking out feac50b87d2a596c5e5b7b82b79ddd65b6dedd8c
+Copying files (->) and directories (=>)
+  from /mnt/store/melpa/working/charmap/
+  to /tmp/charmap-TY9rvR/charmap-20200616.1418
+    charmap.el -> charmap.el
+Created charmap-20200616.1418.tar containing:
+  charmap-20200616.1418/
+  charmap-20200616.1418/charmap-pkg.el
+  charmap-20200616.1418/charmap.el
+ ✓ Success:
+  2026-05-02T01:27:56+0000  charmap-20200616.1418.entry
+  2026-05-02T01:27:56+0000  charmap-20200616.1418.tar
+Built charmap in 3.077s, finished at 2026-05-02T01:27:57+0000

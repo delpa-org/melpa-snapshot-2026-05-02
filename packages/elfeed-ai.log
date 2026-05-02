@@ -1,0 +1,15 @@
+ • Building package elfeed-ai (from github:danielfleischer/elfeed-ai)...
+Updating /mnt/store/melpa/working/elfeed-ai/
+Checking out 10c8f39e3304eca2d6fabb3b06d252d0c0c0bdaa
+Copying files (->) and directories (=>)
+  from /mnt/store/melpa/working/elfeed-ai/
+  to /tmp/elfeed-ai-bgYbza/elfeed-ai-20260301.1831
+    elfeed-ai.el -> elfeed-ai.el
+Created elfeed-ai-20260301.1831.tar containing:
+  elfeed-ai-20260301.1831/
+  elfeed-ai-20260301.1831/elfeed-ai-pkg.el
+  elfeed-ai-20260301.1831/elfeed-ai.el
+ ✓ Success:
+  2026-05-02T01:39:12+0000  elfeed-ai-20260301.1831.entry
+  2026-05-02T01:39:12+0000  elfeed-ai-20260301.1831.tar
+Built elfeed-ai in 3.571s, finished at 2026-05-02T01:39:13+0000

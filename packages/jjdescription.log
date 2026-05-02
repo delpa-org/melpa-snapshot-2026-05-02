@@ -1,0 +1,15 @@
+ • Building package jjdescription (from github:necaris/jjdescription.el)...
+Updating /mnt/store/melpa/working/jjdescription/
+Checking out cd2478f0e2f92cb823110caba22fe0eaafeed07e
+Copying files (->) and directories (=>)
+  from /mnt/store/melpa/working/jjdescription/
+  to /tmp/jjdescription-QNw99h/jjdescription-20251011.159
+    jjdescription.el -> jjdescription.el
+Created jjdescription-20251011.159.tar containing:
+  jjdescription-20251011.159/
+  jjdescription-20251011.159/jjdescription-pkg.el
+  jjdescription-20251011.159/jjdescription.el
+ ✓ Success:
+  2026-05-02T01:59:57+0000  jjdescription-20251011.159.entry
+  2026-05-02T01:59:57+0000  jjdescription-20251011.159.tar
+Built jjdescription in 5.227s, finished at 2026-05-02T01:59:59+0000

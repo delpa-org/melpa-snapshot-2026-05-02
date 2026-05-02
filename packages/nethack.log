@@ -1,0 +1,33 @@
+ • Building package nethack (from github:Feyorsh/nethack-el)...
+Updating /mnt/store/melpa/working/nethack/
+Checking out 4c6e483966eee5a210b99ea8de34d20146e21237
+Copying files (->) and directories (=>)
+  from /mnt/store/melpa/working/nethack/
+  to /tmp/nethack-I0I9Ku/nethack-20260417.234
+    nethack-api.el -> nethack-api.el
+    nethack-cmd.el -> nethack-cmd.el
+    nethack-compat.el -> nethack-compat.el
+    nethack-gen-tiles.el -> nethack-gen-tiles.el
+    nethack-keys.el -> nethack-keys.el
+    nethack-lisprec.el -> nethack-lisprec.el
+    nethack-options.el -> nethack-options.el
+    nethack.el -> nethack.el
+    enh-367.patch -> enh-367.patch
+    enh-370.patch -> enh-370.patch
+Created nethack-20260417.234.tar containing:
+  nethack-20260417.234/
+  nethack-20260417.234/enh-367.patch
+  nethack-20260417.234/enh-370.patch
+  nethack-20260417.234/nethack-api.el
+  nethack-20260417.234/nethack-cmd.el
+  nethack-20260417.234/nethack-compat.el
+  nethack-20260417.234/nethack-gen-tiles.el
+  nethack-20260417.234/nethack-keys.el
+  nethack-20260417.234/nethack-lisprec.el
+  nethack-20260417.234/nethack-options.el
+  nethack-20260417.234/nethack-pkg.el
+  nethack-20260417.234/nethack.el
+ ✓ Success:
+  2026-05-01T23:32:23+0000  nethack-20260417.234.entry
+  2026-05-01T23:32:23+0000  nethack-20260417.234.tar
+Built nethack in 3.659s, finished at 2026-05-01T23:32:24+0000

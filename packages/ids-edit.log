@@ -1,0 +1,19 @@
+ • Building package ids-edit (from github:kawabata/ids-edit)...
+Updating /mnt/store/melpa/working/ids-edit/
+Checking out 8562a6cbfb3f2d44bc6f62ab15081a80f8fee502
+Copying files (->) and directories (=>)
+  from /mnt/store/melpa/working/ids-edit/
+  to /tmp/ids-edit-BV0c59/ids-edit-20170818.1502
+    ids-edit.el -> ids-edit.el
+    ids-cdp.txt -> ids-cdp.txt
+    ucs-strokes.txt -> ucs-strokes.txt
+Created ids-edit-20170818.1502.tar containing:
+  ids-edit-20170818.1502/
+  ids-edit-20170818.1502/ids-cdp.txt
+  ids-edit-20170818.1502/ids-edit-pkg.el
+  ids-edit-20170818.1502/ids-edit.el
+  ids-edit-20170818.1502/ucs-strokes.txt
+ ✓ Success:
+  2026-05-02T01:57:19+0000  ids-edit-20170818.1502.entry
+  2026-05-02T01:57:19+0000  ids-edit-20170818.1502.tar
+Built ids-edit in 3.841s, finished at 2026-05-02T01:57:20+0000

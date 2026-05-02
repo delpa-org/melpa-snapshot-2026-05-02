@@ -1,0 +1,15 @@
+ • Building package inf-clojure (from github:clojure-emacs/inf-clojure)...
+Updating /mnt/store/melpa/working/inf-clojure/
+Checking out 4d3b8fae32caf91e0f9432004bbe861f54ce9c0c
+Copying files (->) and directories (=>)
+  from /mnt/store/melpa/working/inf-clojure/
+  to /tmp/inf-clojure-IzwJVb/inf-clojure-20260227.658
+    inf-clojure.el -> inf-clojure.el
+Created inf-clojure-20260227.658.tar containing:
+  inf-clojure-20260227.658/
+  inf-clojure-20260227.658/inf-clojure-pkg.el
+  inf-clojure-20260227.658/inf-clojure.el
+ ✓ Success:
+  2026-05-02T01:57:49+0000  inf-clojure-20260227.658.entry
+  2026-05-02T01:57:49+0000  inf-clojure-20260227.658.tar
+Built inf-clojure in 3.521s, finished at 2026-05-02T01:57:50+0000

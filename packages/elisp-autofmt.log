@@ -1,0 +1,19 @@
+ • Building package elisp-autofmt (from codeberg:ideasman42/emacs-elisp-autofmt)...
+Updating /mnt/store/melpa/working/elisp-autofmt/
+Checking out b1cdd8661930a35b1633ccc28b27b793145cd108
+Copying files (->) and directories (=>)
+  from /mnt/store/melpa/working/elisp-autofmt/
+  to /tmp/elisp-autofmt-PaCWUb/elisp-autofmt-20260407.326
+    elisp-autofmt.el -> elisp-autofmt.el
+    elisp-autofmt.py -> elisp-autofmt.py
+    elisp-autofmt.overrides.json -> elisp-autofmt.overrides.json
+Created elisp-autofmt-20260407.326.tar containing:
+  elisp-autofmt-20260407.326/
+  elisp-autofmt-20260407.326/elisp-autofmt-pkg.el
+  elisp-autofmt-20260407.326/elisp-autofmt.el
+  elisp-autofmt-20260407.326/elisp-autofmt.overrides.json
+  elisp-autofmt-20260407.326/elisp-autofmt.py
+ ✓ Success:
+  2026-05-02T01:39:26+0000  elisp-autofmt-20260407.326.entry
+  2026-05-02T01:39:26+0000  elisp-autofmt-20260407.326.tar
+Built elisp-autofmt in 3.738s, finished at 2026-05-02T01:39:27+0000

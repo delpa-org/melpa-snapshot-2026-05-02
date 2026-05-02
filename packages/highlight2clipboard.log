@@ -1,0 +1,19 @@
+ • Building package highlight2clipboard (from github:Lindydancer/highlight2clipboard)...
+Updating /mnt/store/melpa/working/highlight2clipboard/
+Checking out 6564fafd09a9c676b4d393f2260a0c73daac7257
+Copying files (->) and directories (=>)
+  from /mnt/store/melpa/working/highlight2clipboard/
+  to /tmp/highlight2clipboard-R0VJPV/highlight2clipboard-20240516.1942
+    highlight2clipboard.el -> highlight2clipboard.el
+    bin => bin
+Created highlight2clipboard-20240516.1942.tar containing:
+  highlight2clipboard-20240516.1942/
+  highlight2clipboard-20240516.1942/bin/
+  highlight2clipboard-20240516.1942/bin/highlight2clipboard-osx.py
+  highlight2clipboard-20240516.1942/bin/highlight2clipboard-w32.rb
+  highlight2clipboard-20240516.1942/highlight2clipboard-pkg.el
+  highlight2clipboard-20240516.1942/highlight2clipboard.el
+ ✓ Success:
+  2026-05-02T01:55:46+0000  highlight2clipboard-20240516.1942.entry
+  2026-05-02T01:55:46+0000  highlight2clipboard-20240516.1942.tar
+Built highlight2clipboard in 3.801s, finished at 2026-05-02T01:55:47+0000

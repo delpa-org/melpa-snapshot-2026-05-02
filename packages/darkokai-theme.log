@@ -1,0 +1,15 @@
+ • Building package darkokai-theme (from github:sjrmanning/darkokai)...
+Updating /mnt/store/melpa/working/darkokai-theme/
+Checking out bd1e2bc33a81b331cc7747cd2f405f793348061d
+Copying files (->) and directories (=>)
+  from /mnt/store/melpa/working/darkokai-theme/
+  to /tmp/darkokai-theme-rxFSkP/darkokai-theme-20260316.1908
+    darkokai-theme.el -> darkokai-theme.el
+Created darkokai-theme-20260316.1908.tar containing:
+  darkokai-theme-20260316.1908/
+  darkokai-theme-20260316.1908/darkokai-theme-pkg.el
+  darkokai-theme-20260316.1908/darkokai-theme.el
+ ✓ Success:
+  2026-05-02T01:33:39+0000  darkokai-theme-20260316.1908.entry
+  2026-05-02T01:33:39+0000  darkokai-theme-20260316.1908.tar
+Built darkokai-theme in 2.777s, finished at 2026-05-02T01:33:40+0000

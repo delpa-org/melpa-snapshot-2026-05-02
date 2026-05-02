@@ -1,0 +1,15 @@
+ • Building package leaf (from github:conao3/leaf.el)...
+Updating /mnt/store/melpa/working/leaf/
+Checking out b49e68613b8efba89c702141f49ad9b4460a7204
+Copying files (->) and directories (=>)
+  from /mnt/store/melpa/working/leaf/
+  to /tmp/leaf-AKjT81/leaf-20260302.652
+    leaf.el -> leaf.el
+Created leaf-20260302.652.tar containing:
+  leaf-20260302.652/
+  leaf-20260302.652/leaf-pkg.el
+  leaf-20260302.652/leaf.el
+ ✓ Success:
+  2026-05-02T02:02:43+0000  leaf-20260302.652.entry
+  2026-05-02T02:02:43+0000  leaf-20260302.652.tar
+Built leaf in 3.162s, finished at 2026-05-02T02:02:44+0000

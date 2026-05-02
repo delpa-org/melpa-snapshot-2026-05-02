@@ -1,0 +1,15 @@
+ • Building package envrc (from github:purcell/envrc)...
+Updating /mnt/store/melpa/working/envrc/
+Checking out 60820285aeed4f87969d663a1c14a905c7bb763a
+Copying files (->) and directories (=>)
+  from /mnt/store/melpa/working/envrc/
+  to /tmp/envrc-t39Uoq/envrc-20260325.1609
+    envrc.el -> envrc.el
+Created envrc-20260325.1609.tar containing:
+  envrc-20260325.1609/
+  envrc-20260325.1609/envrc-pkg.el
+  envrc-20260325.1609/envrc.el
+ ✓ Success:
+  2026-05-02T01:40:45+0000  envrc-20260325.1609.entry
+  2026-05-02T01:40:45+0000  envrc-20260325.1609.tar
+Built envrc in 3.551s, finished at 2026-05-02T01:40:46+0000

@@ -1,0 +1,15 @@
+ • Building package hnreader (from github:thanhvg/emacs-hnreader)...
+Updating /mnt/store/melpa/working/hnreader/
+Checking out a56f67a99a855ca656da1c1985e09f44509e4bbb
+Copying files (->) and directories (=>)
+  from /mnt/store/melpa/working/hnreader/
+  to /tmp/hnreader-wlPENm/hnreader-20250703.328
+    hnreader.el -> hnreader.el
+Created hnreader-20250703.328.tar containing:
+  hnreader-20250703.328/
+  hnreader-20250703.328/hnreader-pkg.el
+  hnreader-20250703.328/hnreader.el
+ ✓ Success:
+  2026-05-02T01:56:08+0000  hnreader-20250703.328.entry
+  2026-05-02T01:56:08+0000  hnreader-20250703.328.tar
+Built hnreader in 2.706s, finished at 2026-05-02T01:56:09+0000

@@ -1,0 +1,37 @@
+ • Building package magnus (from github:hrishikeshs/magnus)...
+Updating /mnt/store/melpa/working/magnus/
+Checking out ef87ed770acf3113f060afdd6949ac24ce46dee8
+Copying files (->) and directories (=>)
+  from /mnt/store/melpa/working/magnus/
+  to /tmp/magnus-nnZNn5/magnus-20260421.201
+    lint.el -> lint.el
+    magnus-attention.el -> magnus-attention.el
+    magnus-context.el -> magnus-context.el
+    magnus-coord.el -> magnus-coord.el
+    magnus-health.el -> magnus-health.el
+    magnus-instances.el -> magnus-instances.el
+    magnus-persistence.el -> magnus-persistence.el
+    magnus-process.el -> magnus-process.el
+    magnus-status.el -> magnus-status.el
+    magnus-trace.el -> magnus-trace.el
+    magnus-transient.el -> magnus-transient.el
+    magnus.el -> magnus.el
+Created magnus-20260421.201.tar containing:
+  magnus-20260421.201/
+  magnus-20260421.201/lint.el
+  magnus-20260421.201/magnus-attention.el
+  magnus-20260421.201/magnus-context.el
+  magnus-20260421.201/magnus-coord.el
+  magnus-20260421.201/magnus-health.el
+  magnus-20260421.201/magnus-instances.el
+  magnus-20260421.201/magnus-persistence.el
+  magnus-20260421.201/magnus-pkg.el
+  magnus-20260421.201/magnus-process.el
+  magnus-20260421.201/magnus-status.el
+  magnus-20260421.201/magnus-trace.el
+  magnus-20260421.201/magnus-transient.el
+  magnus-20260421.201/magnus.el
+ ✓ Success:
+  2026-05-01T23:27:47+0000  magnus-20260421.201.entry
+  2026-05-01T23:27:47+0000  magnus-20260421.201.tar
+Built magnus in 3.747s, finished at 2026-05-01T23:27:48+0000

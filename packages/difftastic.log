@@ -1,0 +1,17 @@
+ • Building package difftastic (from github:pkryger/difftastic.el)...
+Updating /mnt/store/melpa/working/difftastic/
+Checking out 7db20929cac31687a529943c3d8d5b44fd8d69e2
+Copying files (->) and directories (=>)
+  from /mnt/store/melpa/working/difftastic/
+  to /tmp/difftastic-TjbTo4/difftastic-20260408.950
+    difftastic-bindings.el -> difftastic-bindings.el
+    difftastic.el -> difftastic.el
+Created difftastic-20260408.950.tar containing:
+  difftastic-20260408.950/
+  difftastic-20260408.950/difftastic-bindings.el
+  difftastic-20260408.950/difftastic-pkg.el
+  difftastic-20260408.950/difftastic.el
+ ✓ Success:
+  2026-05-02T01:34:50+0000  difftastic-20260408.950.entry
+  2026-05-02T01:34:50+0000  difftastic-20260408.950.tar
+Built difftastic in 3.151s, finished at 2026-05-02T01:34:51+0000
